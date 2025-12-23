@@ -1,0 +1,26 @@
+# Virtual Environments
+venv/
+venv_tf/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files (too large)
+models/*.h5
+models/*.pt
+models/*.pth
+
+# Audio temp files
+*.wav
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Datasets (DO NOT upload to GitHub)
+datasets/
+datasets/*.csv
